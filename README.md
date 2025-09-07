@@ -59,4 +59,4 @@ python main.py
 
 ---
 
-© Proyecto educativo – tono estudiantil, claro y sin plagio.
+
